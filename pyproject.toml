@@ -1,0 +1,10 @@
+[project]
+name = "checkout-service"
+version = "0.4.0"
+description = "Public community fork snapshot of checkout-service payment and retry helpers."
+requires-python = ">=3.11"
+authors = [{ email = "samira@retail-sdk.example" }]
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
